@@ -1,0 +1,114 @@
+{
+  "global_market": {
+    "2025": 14.94,
+    "2026": 17.1,
+    "2027": 19.6,
+    "2028": 22.5,
+    "2029": 25.7,
+    "2030": 29.53,
+    "cagr": 14.6,
+    "source": "MarketsandMarkets 2026"
+  },
+  "turkey_market": {
+    "theoretical_total_usd": 328000000,
+    "year1_realistic_usd": {
+      "low": 5400000,
+      "high": 12500000
+    },
+    "breakdown": {
+      "genetik_ihaletler": 70000000,
+      "tuseb": 23000000,
+      "turkok": 2500000,
+      "nipt_ozel": 7500000,
+      "molekuler_onkoloji": 170000000
+    }
+  },
+  "competitors": [
+    {
+      "brand": "Illumina",
+      "distributor": "Genera",
+      "area": "Kısa okuma — tıbbi genetik, kanser, NIPT",
+      "market_share": ">90%"
+    },
+    {
+      "brand": "MGI (BGI)",
+      "distributor": "Nukleus",
+      "area": "Kısa okuma — fiyat odaklı",
+      "market_share": "Büyüyen"
+    },
+    {
+      "brand": "Oxford Nanopore",
+      "distributor": "Nukleus",
+      "area": "Uzun okuma — BAP, halk sağlığı, HLA",
+      "market_share": "Lider uzun okuma"
+    },
+    {
+      "brand": "Roche",
+      "distributor": "Belirsiz",
+      "area": "SBX teknolojisi — 2026 lansmanı",
+      "market_share": "Yeni giriş"
+    },
+    {
+      "brand": "PacBio",
+      "distributor": "EYS Medikal",
+      "area": "Uzun okuma — 2. distribütör",
+      "market_share": "Niş"
+    }
+  ],
+  "setup_costs_usd": {
+    "mekansal_altyapi": [
+      80000,
+      150000
+    ],
+    "distributorluk_ucretleri": [
+      50000,
+      200000
+    ],
+    "yasal_regulasyon": [
+      40000,
+      80000
+    ],
+    "ilk_personel": [
+      60000,
+      100000
+    ],
+    "kurumsal_kimlik": [
+      20000,
+      40000
+    ],
+    "toplam": [
+      250000,
+      570000
+    ]
+  },
+  "annual_opex_usd": {
+    "personel": [
+      250000,
+      450000
+    ],
+    "ofis_depo": [
+      30000,
+      60000
+    ],
+    "arac_saha": [
+      40000,
+      80000
+    ],
+    "cihaz_demo_bakim": [
+      60000,
+      150000
+    ],
+    "lojistik_ihale": [
+      70000,
+      150000
+    ],
+    "pazarlama": [
+      40000,
+      80000
+    ],
+    "toplam": [
+      500000,
+      985000
+    ]
+  }
+}

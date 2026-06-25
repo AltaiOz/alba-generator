@@ -1,0 +1,128 @@
+{
+  "local_risk_profile": [
+    {
+      "indicator": "Nadir hastalık taşıyıcılık oranı",
+      "value": "Her 16 kişiden 1'i",
+      "source": "Çukurova Üniversitesi, Şubat 2026"
+    },
+    {
+      "indicator": "FKU sıklığı",
+      "value": "4.000'de 1 (dünya lideri)",
+      "source": "Türkiye dünyada en sık"
+    },
+    {
+      "indicator": "Akraba evliliği (ulusal)",
+      "value": "%3,0 (2025)",
+      "source": "TÜİK, düşüş trendinde"
+    },
+    {
+      "indicator": "Akraba evliliği (Şanlıurfa)",
+      "value": "%16,9",
+      "source": "TÜİK 2025; en yüksek il"
+    },
+    {
+      "indicator": "Obezite (15+ yaş)",
+      "value": "%21,8",
+      "source": "TÜİK 2025; kadınlarda %24,8"
+    },
+    {
+      "indicator": "Günlük tütün kullanımı",
+      "value": "%30,1",
+      "source": "TÜİK 2025"
+    },
+    {
+      "indicator": "Teşhis edilmemiş Hepatit B/C",
+      "value": "~4,25 milyon",
+      "source": "Viral Hepatit Kontrol Programı"
+    },
+    {
+      "indicator": "Yıllık akciğer kanseri",
+      "value": "41.000 yeni tanı",
+      "source": "TTOD / AstraZeneca 2025"
+    },
+    {
+      "indicator": "Akciğer kanseri ekonomik yük",
+      "value": "129 milyar TL/yıl",
+      "source": "Aynı rapor"
+    },
+    {
+      "indicator": "İskemik kalp hastalığı ölümleri",
+      "value": "~78.700/yıl",
+      "source": "TÜİK; tüm ölümlerin lideri"
+    },
+    {
+      "indicator": "Serviks kanseri",
+      "value": "Yüz binde 4,5",
+      "source": "HSGM; yılda 2.300+ tanı"
+    }
+  ],
+  "global_benchmarks": [
+    {
+      "country": "Mısır",
+      "program": "100 Milyon Sehha",
+      "scope": "60M+ taranan",
+      "result": "4,1M tedavi, %99 kür",
+      "relevance": "4,25M hasta için model"
+    },
+    {
+      "country": "İngiltere",
+      "program": "WGS Yenidoğan",
+      "scope": "100K yenidoğan",
+      "result": "Her 200'de 1 nadir hastalık",
+      "relevance": "Türkiye 2./3. uygulayıcı"
+    },
+    {
+      "country": "Dubai",
+      "program": "Evlilik Öncesi",
+      "scope": "782 gen, 840+ hastalık",
+      "result": "%7,9 riskli çift",
+      "relevance": "Mevcut talasemi genişletilebilir"
+    },
+    {
+      "country": "Avustralya",
+      "program": "Serviks Eliminasyonu",
+      "scope": "HPV aşı + tarama",
+      "result": "2035 eliminasyon hedefi",
+      "relevance": "Katılım ve kendi-örnekleme farkı"
+    },
+    {
+      "country": "ABD",
+      "program": "Akciğer Kanseri (USPSTF)",
+      "scope": "50-80 yaş, LDCT",
+      "result": "NELSON/NLST kanıtı",
+      "relevance": "TTOD resmi talebi"
+    }
+  ],
+  "recommendations": [
+    {
+      "name": "NGS-Tabanlı Genişletilmiş Yenidoğan",
+      "priority": 5,
+      "impact": 9.5,
+      "rationale": "1/16 taşıyıcılık, İngiltere öncü"
+    },
+    {
+      "name": "Geniş Panel Evlilik Öncesi",
+      "priority": 5,
+      "impact": 9.2,
+      "rationale": "Şanlıurfa %16,9, mevcut altyapı"
+    },
+    {
+      "name": "Ulusal Akciğer Kanseri (LDCT)",
+      "priority": 5,
+      "impact": 8.8,
+      "rationale": "TTOD talebi, 7.576 önlenebilir ölüm"
+    },
+    {
+      "name": "Toplum Tabanlı Hepatit B/C",
+      "priority": 4,
+      "impact": 8.5,
+      "rationale": "4,25M hasta, Mısır modeli"
+    },
+    {
+      "name": "Farmakogenomik Entegrasyonu",
+      "priority": 4,
+      "impact": 7.5,
+      "rationale": "78.700 KVH ölümü, dünyada erken"
+    }
+  ]
+}

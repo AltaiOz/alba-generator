@@ -1,0 +1,173 @@
+{
+  "name": "Kamu Sağlığı Tarama Raporu",
+  "description": "AlbaProjeCa.docx tabanlı - Mevcut durum, emsaller ve genişleme fırsatları",
+  "style": {
+    "primary_color": "#0B2B3C",
+    "secondary_color": "#0E7C7B",
+    "accent_color": "#4ECDC4",
+    "text_color": "#1B2730",
+    "muted_color": "#6B7B82",
+    "title_font": "Cambria",
+    "body_font": "Calibri"
+  },
+  "sections": [
+    {
+      "type": "Başlık",
+      "title": "TÜRKİYE'DE KAMU SAĞLIĞI TARAMA PROGRAMLARI",
+      "content": ""
+    },
+    {
+      "type": "Alt Başlık",
+      "title": "Mevcut Durum, Küresel Emsaller ve Genişleme Fırsatları",
+      "content": ""
+    },
+    {
+      "type": "Metin",
+      "title": "Yönetici Özeti",
+      "content": "Türkiye, dünya standartlarında kamu sağlığı tarama altyapısına sahip: yenidoğan metabolik taraması 1987'den beri, üç kanser türü için toplum tabanlı tarama 2009'dan beri, kan güvenliği (NAT dahil) onlarca yıldır, evlilik öncesi talasemi taraması zorunlu. Ancak üç kategoride belirgin boşluklar var: (A) Bilim camiasının talep ettiği genişlemeler (akciğer kanseri, genişletilmiş yenidoğan), (B) Yerel epidemiyolojiye rağmen taranmayan alanlar (hepatit B/C, geniş genetik panel), (C) NGS-tabanlı yeni nesil yaklaşımlar (WGS yenidoğan, geniş panel evlilik öncesi)."
+    },
+    {
+      "type": "Metin",
+      "title": "Mevcut Durum: Ulusal Kanser Tarama Programı",
+      "content": "202 KETEM aracılığıyla 3 kanser türü: Serviks (30-65 yaş, 5 yılda HPV-DNA), Meme (40-69 yaş, 2 yılda mamografi), Kolorektal (50-70 yaş, 2 yılda gaitada gizli kan). DİKKAT: Akciğer, prostat, mide, karaciğer kanserleri ulusal taramada YOK."
+    },
+    {
+      "type": "Metin",
+      "title": "Mevcut Durum: Yenidoğan Tarama Programı",
+      "content": "1987 FKU → 2006 Hipotiroidi → 2008 Biyotinidaz → 2015 Kistik Fibrozis → 2017-22 Adrenal Hiperplazi → 2022 SMA. Toplam 5 hastalık, yılda ~4.500 çocuk sağlıklı hayata kavuşuyor. Aynı topuk kanıyla 40-60 hastalık taranabilir."
+    },
+    {
+      "type": "Metin",
+      "title": "Küresel Emsal: Mısır '100 Milyon Sehha'",
+      "content": "2018'de başlatıldı, 9 ayda 60M+ kişi tarandı, 4,1M+ hasta tedavi edildi (%99 kür), yeni enfeksiyon oranı 300/100K'dan 9/100K'ya düştü. WHO hepatit C eliminasyon doğrulaması alan ilk ülke. Türkiye'nin 4,25M teşhis edilmemiş hepatit B/C hastası için doğrudan uygulanabilir model."
+    },
+    {
+      "type": "Metin",
+      "title": "Küresel Emsal: İngiltere WGS Yenidoğan",
+      "content": "Genomics England 'Generation Study': 100.000 yenidoğan, 500+ gen, 200+ nadir hastalık. Her 200 bebekten 1'inde tedavi edilebilir nadir hastalık. NHS 2026'da TÜM yenidoğanlara WGS sunmayı duyurdu (650M£). Türkiye 2. veya 3. uygulayıcı olabilir."
+    },
+    {
+      "type": "Metin",
+      "title": "Küresel Emsal: Dubai Geniş Panel Evlilik Öncesi",
+      "content": "782 gen, 840+ otozomal resesif hastalık. 1.000 çift tarandı, %7,9 riskli bulundu. Türkiye'nin mevcut zorunlu evlilik öncesi talasemi taraması, bu modele genişletilebilir doğal platform."
+    },
+    {
+      "type": "Metin",
+      "title": "Öneri 1: NGS-Tabanlı Genişletilmiş Yenidoğan",
+      "content": "Mevcut 5 hastalıktan 40-60'a çıkarma. Türkiye nadir hastalık taşıyıcılık oranı 1/16 (dünya ortalaması üzerinde). İngiltere 2026'da ulusal uygulamaya geçiyor. Aşamalı strateji: Önce tandem MS (40-60 hastalık), sonra NGS/WGS pilot (yüksek akraba evliliği illeri)."
+    },
+    {
+      "type": "Metin",
+      "title": "Öneri 2: Geniş Panel Evlilik Öncesi Genetik Tarama",
+      "content": "Mevcut talasemi-odaklı taramayı Dubai modeline benzer 500-800 gen kapsamına çıkarma. Şanlıurfa (%16,9 akraba evliliği) ve Doğu/GD Anadolu'da (7 il %10 üzerinde) pilot. Kritik: Test evlilik kararından ÖNCE yapılmalı (Suudi Arabistan dersi)."
+    },
+    {
+      "type": "Metin",
+      "title": "Öneri 3: Ulusal Akciğer Kanseri Taraması (LDCT)",
+      "content": "Türk Tıbbi Onkoloji Derneği resmi talebi var. Aralık 2024 maliyet-etkinlik analizi: 7.576 erken ölüm önlenebilir, 13.636 vaka erken evrede yakalanabilir. Sigara prevalansı %30,1. Hedef: 50-80 yaş, ≥20-25 paket/yıl öykü."
+    },
+    {
+      "type": "Metin",
+      "title": "Öneri 4: Toplum Tabanlı Hepatit B/C Taraması",
+      "content": "Mısır modeli: mobil üniteler + sabit noktalar + 20 dakikada sonuç + 1 hafta içinde tedavi. 4,25M teşhis edilmemiş hasta. Dünya Bankası'ndan 250M$ finansman emsali var. Cumhurbaşkanlığı himayesinde yürütülürse güçlü görünürlük."
+    },
+    {
+      "type": "Metin",
+      "title": "Öneri 5: Farmakogenomik Test Entegrasyonu",
+      "content": "Reçete öncesi ilaç-gen etkileşimi taraması (CYP2D6, CYP2C19). Özellikle kardiyovasküler (klopidogrel), psikiyatrik, onkoloji ilaçları. Türkiye yüksek kardiyovasküler yük (78.700+/yıl) ile öncü olabilir. Dünyada da erken aşamada — fırsat ve risk."
+    },
+    {
+      "type": "Metin",
+      "title": "Kamu Görünürlüğü Değerlendirmesi",
+      "content": "Büyük ölçekli, ölçülebilir sonuçlu kampanyalar güçlü görünürlük sağlar: Mısır hepatit C (WHO altın sertifika), Avustralya serviks eliminasyonu ('dünyada ilk'), İngiltere genomik yenidoğan (bilim liderliği anlatısı). Türkiye için akciğer kanseri ve hepatit eliminasyonu çift yönlü değer taşır."
+    },
+    {
+      "type": "Metin",
+      "title": "Sonuç ve Sonraki Adımlar",
+      "content": "1. ALBA için: 5 öncelikli alandan NGS/IVD uzmanlığıyla en iyi örtüşeni seç, HSGM/TÜSEB/derneklerle ön temas kur.\n2. Politika notu: Bulguları akademik derneklerin resmi talepleriyle ilişkilendir, kamu-özel ortaklık modeli öner.\n3. Bölgesel pilot: Genetik taramaları Şanlıurfa ve benzeri illerde Halk Sağlığı Müdürlükleriyle istişare et."
+    }
+  ],
+  "tables": {
+    "fixed": [
+      {
+        "name": "Ulusal Kanser Tarama Programları",
+        "columns": ["Kanser Türü", "Hedef Grup", "Yöntem ve Sıklık", "Durum / Veri"],
+        "rows": 3,
+        "placeholder_rows": [
+          ["Serviks", "30-65 yaş kadınlar", "5 yılda bir HPV-DNA", "Yılda 2.300+ yeni tanı"],
+          ["Meme", "40-69 yaş kadınlar", "2 yılda bir mamografi", "Erken evre 5 yıllık sağkalım %97,9"],
+          ["Kolorektal", "50-70 yaş", "2 yılda gaitada gizli kan", "Tüm TSM, Aile Hekimleri, KETEM'lerde ücretsiz"]
+        ]
+      },
+      {
+        "name": "Küresel Emsaller Karşılaştırması",
+        "columns": ["Ülke/Program", "Kapsam", "Sonuç", "Türkiye İçin Anlamı"],
+        "rows": 4,
+        "placeholder_rows": [
+          ["Mısır - 100M Sehha", "60M+ taranan", "4,1M tedavi, %99 kür", "4,25M teşhis edilmemiş hasta için model"],
+          ["İngiltere - WGS Yenidoğan", "100K yenidoğan", "Her 200'de 1 nadir hastalık", "Türkiye 2./3. uygulayıcı olabilir"],
+          ["Dubai - Evlilik Öncesi", "782 gen, 840+ hastalık", "%7,9 riskli çift", "Mevcut talasemi taraması genişletilebilir"],
+          ["Avustralya - Serviks", "HPV aşı + tarama", "2035 eliminasyon hedefi", "Katılım oranları ve kendi-örnekleme farkı"]
+        ]
+      },
+      {
+        "name": "Yerel Risk Profili",
+        "columns": ["Gösterge", "Değer", "Kaynak / Not"],
+        "rows": 10,
+        "placeholder_rows": [
+          ["Nadir hastalık taşıyıcılık oranı", "Her 16 kişiden 1'i", "Çukurova Üniversitesi, Şubat 2026"],
+          ["FKU sıklığı", "4.000'de 1 (dünya lideri)", "Türkiye dünyada en sık"],
+          ["Akraba evliliği (ulusal)", "%3,0 (2025)", "TÜİK, düşüş trendinde"],
+          ["Akraba evliliği (Şanlıurfa)", "%16,9", "TÜİK 2025; en yüksek il"],
+          ["Obezite (15+ yaş)", "%21,8", "TÜİK 2025; kadınlarda %24,8"],
+          ["Günlük tütün kullanımı", "%30,1", "TÜİK 2025"],
+          ["Teşhis edilmemiş Hepatit B/C", "~4,25 milyon", "Viral Hepatit Kontrol Programı"],
+          ["Yıllık akciğer kanseri", "41.000 yeni tanı", "TTOD / AstraZeneca 2025"],
+          ["İskemik kalp hastalığı ölümleri", "~78.700/yıl", "TÜİK; tüm ölümlerin lideri"],
+          ["Serviks kanseri", "Yüz binde 4,5", "HSGM; yılda 2.300+ tanı"]
+        ]
+      },
+      {
+        "name": "Öncelikli Öneriler Matrisi",
+        "columns": ["Öneri", "Neden Şimdi / Neden Türkiye", "Öncelik"],
+        "rows": 5,
+        "placeholder_rows": [
+          ["NGS-Tabanlı Genişletilmiş Yenidoğan", "1/16 taşıyıcılık oranı, İngiltere öncü", "⭐⭐⭐⭐⭐"],
+          ["Geniş Panel Evlilik Öncesi", "Şanlıurfa %16,9, mevcut altyapı var", "⭐⭐⭐⭐⭐"],
+          ["Ulusal Akciğer Kanseri (LDCT)", "TTOD talebi, %30,1 sigara, 7.576 önlenebilir ölüm", "⭐⭐⭐⭐⭐"],
+          ["Toplum Tabanlı Hepatit B/C", "4,25M hasta, Mısır modeli kanıtlanmış", "⭐⭐⭐⭐"],
+          ["Farmakogenomik Entegrasyonu", "78.700 KVH ölümü, dünyada erken aşama", "⭐⭐⭐⭐"]
+        ]
+      }
+    ],
+    "flexible": [
+      {
+        "name": "Kullanıcı Tanımlı Tablo",
+        "columns": ["Sütun 1", "Sütun 2", "Sütun 3"],
+        "rows": 2
+      }
+    ]
+  },
+  "charts": [
+    {
+      "name": "Öneri Öncelik Matrisi",
+      "type": "Çubuk",
+      "x_label": "Öneriler",
+      "y_label": "Etki Skoru",
+      "data": {
+        "Öneri": ["NGS Yenidoğan", "Evlilik Öncesi", "Akciğer Kanseri", "Hepatit B/C", "Farmakogenomik"],
+        "Etki": [9.5, 9.2, 8.8, 8.5, 7.5]
+      }
+    },
+    {
+      "name": "Türkiye Yerel Risk Göstergeleri",
+      "type": "Çubuk",
+      "x_label": "Gösterge",
+      "y_label": "Değer",
+      "data": {
+        "Gösterge": ["Nadir Hastalık (1/16)", "FKU (1/4000)", "Akraba Evl. URFA (%16,9)", "Obezite (%21,8)", "Tütün (%30,1)"],
+        "Değer": [6.25, 25, 16.9, 21.8, 30.1]
+      }
+    }
+  ]
+}

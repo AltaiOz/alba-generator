@@ -1,0 +1,110 @@
+{
+  "name": "Genel Araştırma Raporu (Hibrit)",
+  "description": "Esnek yapıda, sabit + esnek tablolar ve placeholder metinler içeren genel araştırma şablonu",
+  "style": {
+    "primary_color": "#0B2B3C",
+    "secondary_color": "#0E7C7B",
+    "accent_color": "#4ECDC4",
+    "text_color": "#1B2730",
+    "muted_color": "#6B7B82",
+    "title_font": "Cambria",
+    "body_font": "Calibri"
+  },
+  "sections": [
+    {
+      "type": "Başlık",
+      "title": "RAPOR BAŞLIĞI BURAYA",
+      "content": ""
+    },
+    {
+      "type": "Alt Başlık",
+      "title": "Alt başlık / alt konu başlığı",
+      "content": ""
+    },
+    {
+      "type": "Metin",
+      "title": "Yönetici Özeti",
+      "content": "[Bu bölüm raporun en önemli bulgularını 3-5 cümleyle özetlemelidir. Okuyucu bu bölümü okuduktan sonra raporun ana mesajını anlamalıdır.]"
+    },
+    {
+      "type": "Metin",
+      "title": "Mevcut Durum Analizi",
+      "content": "[Mevcut durumu, altyapıyı, mevcut programları ve başlangıç noktasını burada detaylandırın.]"
+    },
+    {
+      "type": "Metin",
+      "title": "Küresel Emsaller / Benchmarking",
+      "content": "[Uluslararası örnekleri, başarı hikayelerini ve Türkiye'ye uyarlanabilir modelleri burada ele alın.]"
+    },
+    {
+      "type": "Metin",
+      "title": "Yerel Risk Profili",
+      "content": "[Türkiye'ye özgü epidemiyolojik, demografik ve sosyoekonomik risk faktörlerini burada analiz edin.]"
+    },
+    {
+      "type": "Metin",
+      "title": "Öncelikli Öneriler",
+      "content": "[En yüksek etkili, uygulanabilir ve görünürlük potansiyeli olan önerileri burada detaylandırın.]"
+    },
+    {
+      "type": "Metin",
+      "title": "Sonuç ve Sonraki Adımlar",
+      "content": "[Raporun ana çıkarımlarını ve önerilen aksiyonları burada özetleyin.]"
+    }
+  ],
+  "tables": {
+    "fixed": [
+      {
+        "name": "Öneri Öncelik Matrisi",
+        "columns": ["Öneri", "Neden Şimdi / Neden Türkiye", "Öncelik"],
+        "rows": 5,
+        "placeholder_rows": [
+          ["Öneri 1 Adı", "Kısa gerekçe", "⭐⭐⭐⭐⭐"],
+          ["Öneri 2 Adı", "Kısa gerekçe", "⭐⭐⭐⭐"],
+          ["Öneri 3 Adı", "Kısa gerekçe", "⭐⭐⭐⭐"],
+          ["Öneri 4 Adı", "Kısa gerekçe", "⭐⭐⭐"],
+          ["Öneri 5 Adı", "Kısa gerekçe", "⭐⭐⭐"]
+        ]
+      },
+      {
+        "name": "Yerel Risk Profili",
+        "columns": ["Gösterge", "Değer", "Kaynak / Not"],
+        "rows": 3,
+        "placeholder_rows": [
+          ["Gösterge 1", "Değer", "Kaynak"],
+          ["Gösterge 2", "Değer", "Kaynak"],
+          ["Gösterge 3", "Değer", "Kaynak"]
+        ]
+      }
+    ],
+    "flexible": [
+      {
+        "name": "Kullanıcı Tanımlı Tablo",
+        "columns": ["Sütun 1", "Sütun 2", "Sütun 3"],
+        "rows": 2
+      }
+    ]
+  },
+  "charts": [
+    {
+      "name": "Öneri Öncelik Matrisi",
+      "type": "Çubuk",
+      "x_label": "Öneriler",
+      "y_label": "Etki Skoru",
+      "data": {
+        "Öneri": ["Öneri 1", "Öneri 2", "Öneri 3", "Öneri 4", "Öneri 5"],
+        "Etki": [9.5, 8.7, 8.2, 7.5, 7.0]
+      }
+    },
+    {
+      "name": "Pazar Büyüme Tahmini",
+      "type": "Çizgi",
+      "x_label": "Yıllar",
+      "y_label": "Milyar USD",
+      "data": {
+        "Yıl": ["2025", "2026", "2027", "2028", "2029", "2030"],
+        "Değer": [14.94, 17.1, 19.6, 22.5, 25.7, 29.53]
+      }
+    }
+  ]
+}

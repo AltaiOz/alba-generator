@@ -1,0 +1,129 @@
+{
+  "name": "Yatırımcı Sunumu (Kısa)",
+  "description": "Kısa, etkileyici, sayı odaklı - 8 slayt",
+  "style": {
+    "primary_color": "#0B2B3C",
+    "secondary_color": "#0E7C7B",
+    "accent_color": "#E8553A",
+    "text_color": "#1B2730",
+    "title_font": "Cambria",
+    "body_font": "Calibri"
+  },
+  "sections": [
+    {
+      "type": "Başlık",
+      "title": "ALBA İŞ GELİŞTİRME",
+      "content": ""
+    },
+    {
+      "type": "Alt Başlık",
+      "title": "Yatırımcı Sunumu",
+      "content": ""
+    },
+    {
+      "type": "Metin",
+      "title": "Problem",
+      "content": "Türkiye'de NGS ve moleküler tanı pazarı parçalı: Her bileşeni farklı distribütör satıyor, kamu kurumları entegre çözüm alamıyor, yabancı üreticiler Türkiye pazarına girmekte zorlanıyor."
+    },
+    {
+      "type": "Metin",
+      "title": "Çözüm",
+      "content": "4 bileşeni (cihaz + kit + yazılım + servis) tek çatı altında birleştiren, kamu odaklı entegre distribütörlük modeli. Danışmanlık + lojistik + % komisyon esnek gelir yapısı."
+    },
+    {
+      "type": "Metin",
+      "title": "Pazar Büyüklüğü",
+      "content": "Küresel NGS: 14,9B$ (2025) → 29,5B$ (2030), %14,6 CAGR.\nTürkiye teorik: 328M+ USD.\nYıl 1 gerçekçi: 5,4-12,5M USD."
+    },
+    {
+      "type": "Metin",
+      "title": "İş Modeli",
+      "content": "1. Danışmanlık & Pazar Girişi\n2. Master Distribütörlük & Lojistik\n3. Hacim Bazlı % Komisyon\n4. Stratejik İş Ortaklığı (JV)"
+    },
+    {
+      "type": "Metin",
+      "title": "Rekabet Avantajı",
+      "content": "✓ Hibrit kanal (kamu + özel)\n✓ Güçlü network ve regülasyon uzmanlığı\n✓ 2 kişilik çevik ekip, yüksek etki\n✓ Entegre çözüm yaklaşımı"
+    },
+    {
+      "type": "Metin",
+      "title": "Finansal Projeksiyon",
+      "content": "Kurulum: 250K-570K USD\nYıllık OPEX: 500K-985K USD\nYıl 1 Ciro: 5,4-12,5M USD\nYıl 3 Ciro: 20M+ USD\nBreak-even: 18-24 ay"
+    },
+    {
+      "type": "Metin",
+      "title": "Ekip",
+      "content": "2 kişilik çekirdek ekip: Moleküler biyoloji + ticari operasyon uzmanlığı. Sektörde 15+ yıl deneyim. Güçlü network (Genera, Nukleus, Gazigen bağlantıları)."
+    },
+    {
+      "type": "Metin",
+      "title": "Talep",
+      "content": "Yatırım: 2-5M USD\nKullanım: Distribütörlük hakları, ilk stok, operasyonel sermaye\nÇıkış: 5 yıl içinde stratejik satış veya IPO"
+    }
+  ],
+  "tables": {
+    "fixed": [
+      {
+        "name": "3 Yıllık Finansal Projeksiyon",
+        "columns": [
+          "Kalem",
+          "Yıl 1",
+          "Yıl 2",
+          "Yıl 3"
+        ],
+        "rows": 4,
+        "placeholder_rows": [
+          [
+            "Ciro (M USD)",
+            "8.9",
+            "15.0",
+            "22.0"
+          ],
+          [
+            "OPEX (M USD)",
+            "0.9",
+            "1.2",
+            "1.5"
+          ],
+          [
+            "Net Kâr (M USD)",
+            "1.5",
+            "3.5",
+            "6.0"
+          ],
+          [
+            "Kâr Marjı (%)",
+            "17%",
+            "23%",
+            "27%"
+          ]
+        ]
+      }
+    ],
+    "flexible": []
+  },
+  "charts": [
+    {
+      "name": "Gelir Büyüme Eğrisi",
+      "type": "Çizgi",
+      "x_label": "Yıllar",
+      "y_label": "Milyon USD",
+      "data": {
+        "Yıl": [
+          "Yıl 1",
+          "Yıl 2",
+          "Yıl 3",
+          "Yıl 4",
+          "Yıl 5"
+        ],
+        "Ciro": [
+          8.9,
+          15.0,
+          22.0,
+          32.0,
+          45.0
+        ]
+      }
+    }
+  ]
+}
